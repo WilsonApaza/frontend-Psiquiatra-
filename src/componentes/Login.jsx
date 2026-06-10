@@ -38,7 +38,7 @@ function Login() {
     function valida() {
         const nuevosErrores = {};
         if (!form.email)    nuevosErrores.email    = 'El email es requerido.';
-        else if (!/\S+@\S+\.\S+/.test(form.email)) nuevosErrores.email = 'Email inválido.';
+        else if (!/\S+@\S+\.\S+/.test(form.email)) nuevosErrores.email = 'Credenciales invalidas';
         if (!form.password) nuevosErrores.password = 'La contraseña es requerida.';
         if (!captchaValido) nuevosErrores.captcha  = 'Debes completar el CAPTCHA.';
         setErrores(nuevosErrores);
@@ -66,7 +66,7 @@ function Login() {
         <div className="login-pagina">
             <div className="login-card">
                 <div className="login-logo">
-                    <h1>MindCare</h1>
+                    <h1>HENDORFIN</h1>
                     <p>Sistema de Gestión Psiquiátrica</p>
                 </div>
 
@@ -84,7 +84,7 @@ function Login() {
                         <input
                             type="email"
                             name="email"
-                            placeholder="usuario@mindcare.com"
+                            placeholder="usuario@gmail.com"
                             value={form.email}
                             onChange={leeForm}
                             className={errores.email ? 'error' : ''}
@@ -118,18 +118,6 @@ function Login() {
                             </button>
                         </div>
                         {errores.password && <span className="mensaje-error">{errores.password}</span>}
-
-                        {/* Indicador fortaleza */}
-                        {fortaleza && (
-                            <div className={`fortaleza-contenedor fortaleza-${fortaleza}`}>
-                                <div className="fortaleza-barra">
-                                    <div className="fortaleza-fill" />
-                                </div>
-                                <span className="fortaleza-texto">
-                                    Contraseña {fortaleza === 'debil' ? 'débil' : fortaleza === 'media' ? 'media' : 'fuerte'}
-                                </span>
-                            </div>
-                        )}
                     </div>
 
                     <div className="captcha-contenedor">

@@ -28,7 +28,7 @@ function Sidebar({ paginaActual, setPagina }) {
     return (
         <aside className="sidebar">
             <div className="sidebar-logo">
-                <h1>Psiquiatra</h1>
+                <h1>Hendorfin</h1>
                 <span>Centro Psiquiátrico</span>
             </div>
 

@@ -64,7 +64,7 @@ h3 { font-family: var(--fontTexto); color: var(--primario); font-size: 2rem; }
     min-height: 100vh;
 }
 
-/* ===== SIDEBAR ===== */
+/* ===== menu ===== */
 .sidebar {
     width: 260px;
     background: linear-gradient(180deg, var(--primarioOscuro) 0%, var(--primario) 100%);
